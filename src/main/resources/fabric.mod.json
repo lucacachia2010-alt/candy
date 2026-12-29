@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "candyloot",
+  "version": "1.0.0",
+  "name": "Cobbleverse Candy Loot",
+  "description": "Adds Exp. Candy L and XL to modded Overworld chests.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.candyloot.CandyLoot"] },
+  "depends": { "minecraft": "1.21.1", "fabricloader": ">=0.16.10", "fabric-api": "*", "cobblemon": "*" }
+}
